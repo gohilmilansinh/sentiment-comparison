@@ -1,8 +1,12 @@
 # Sentiment Classification: LSTM with Attention vs BiLSTM
 
-## Project Overview
-This repository contains a comparative study of recurrent neural network architectures for sentiment analysis on the IMDB dataset (50,000 movie reviews). We benchmark a standard BiLSTM against an LSTM enhanced with additive attention.
+## Results
+| Model | Accuracy | F1-Score | Params | Training Time |
+|-------|----------|----------|--------|----------------|
+| BiLSTM | 51.8% | 18.5% | 2.3M | 300s |
+| **LSTM+Attention** | **84.0%** | **83.6%** | 2.5M | 489s |
 
-**Key Result:** LSTM+Attention achieves **84.0% accuracy (83.6% F1)** , outperforming BiLSTM which fails to converge due to vanishing gradients.
-
-## Repository Structure"# sentiment-comparison" 
+## Quick Start
+```bash
+pip install -r requirements.txt
+python run_experiment.py
