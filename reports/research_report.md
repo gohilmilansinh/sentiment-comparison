@@ -2,8 +2,8 @@
 
 **Author:** Milansinh Manojkumar Gohil 
 **Date:** May 2026  
-**Repository:** [GitHub link]
-
+**Repository:** [https://github.com/gohilmilansinh/sentiment-comparison
+](https://github.com/gohilmilansinh/sentiment-comparison)
 ---
 
 ## Abstract
@@ -112,11 +112,11 @@ This study demonstrates that adding an attention mechanism to a standard LSTM dr
 ## 6. Reproducibility
 
 All code, experiment logs, and trained models are available at:  
-[https://github.com/yourusername/sentiment-comparison](https://github.com/yourusername/sentiment-comparison)
+[https://github.com/gohilmilansinh/sentiment-comparison](https://github.com/gohilmilansinh/sentiment-comparison)
 
 To reproduce the results:
 ```bash
-git clone https://github.com/yourusername/sentiment-comparison.git
+git clone https://github.com/gohilmilansinh/sentiment-comparison.git
 cd sentiment-comparison
 pip install -r requirements.txt
 python run_experiment.py
